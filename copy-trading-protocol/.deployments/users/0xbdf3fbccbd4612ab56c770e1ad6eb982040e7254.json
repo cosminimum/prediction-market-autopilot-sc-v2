@@ -1,0 +1,18 @@
+{
+  "userEOA": "0xBDf3fBCCbd4612aB56C770e1aD6EB982040e7254",
+  "operatorAddress": "0x689A69bF1EB2BEAf89f0E004342a23887BC7ed3b",
+  "operatorPrivateKey": "***REDACTED***",
+  "safeAddress": "0x0663117bd171bbcfd86d473bb028ddf244f19a0b",
+  "apiCredentials": {},
+  "tradeRouterAddress": "0x7D012C0efA5c5f5fA08EB5aae0cF0fa9E8E04Ca8",
+  "setupComplete": false,
+  "steps": {
+    "apiCredentials": true,
+    "safeDeployed": true,
+    "moduleEnabled": true,
+    "guardSet": true,
+    "userRegistered": false,
+    "tokensApproved": true
+  },
+  "timestamp": "2025-12-03T22:11:59.585Z"
+}

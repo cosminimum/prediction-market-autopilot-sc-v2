@@ -1,0 +1,20 @@
+{
+  "safeAddress": "0x1a4d0b7bf5f1b7d45c3e07dcee45b745852ef942",
+  "userWallet": "0x416BEa630048E591B7f71Ba3D4C8463b6ce8F421",
+  "userPrivateKey": "0xc99eec5d026fd6ada4dc9fb1ea1f2496ee294db86db2aa186fd12491d8d7501c",
+  "market": {
+    "name": "Gemini 3.0 Released by November 22",
+    "tokenIdYes": "27118005682285918993655007097581489752967238777541949407788676156434813461406",
+    "conditionId": "0xba1d8294981a89bc42520fe65c234684a64a6643fea82de99cac50b869f286e3",
+    "url": "https://polymarket.com/event/gemini-3pt0-released-by?tid=1763046855218"
+  },
+  "transactions": {
+    "approval": "0x362faed4617fcdaf9c10bf3809583b15c806b049291bff78dedbc02e48e59a0f"
+  },
+  "nextSteps": [
+    "Execute trade manually or via CLOB SDK",
+    "Record position in TradeModule",
+    "Verify position on-chain"
+  ],
+  "timestamp": "2025-11-13T16:33:58.517Z"
+}

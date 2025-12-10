@@ -1,0 +1,29 @@
+{
+  "network": "polygon",
+  "timestamp": "2025-12-02T21:01:39.507Z",
+  "deployer": "0x7DC610E48392682AAE62BE53D7Aa0a30905Ace25",
+  "contracts": {
+    "TradeRouterV2": {
+      "address": "0x7D012C0efA5c5f5fA08EB5aae0cF0fa9E8E04Ca8",
+      "operator": "0xCbDE9686C88dc090C0F0CCe732d98ECADc06AF31",
+      "treasury": "0xBDf3fBCCbd4612aB56C770e1aD6EB982040e7254",
+      "config": {
+        "tradeFeeRate": "0.3%",
+        "traderCut": "33.33%"
+      }
+    }
+  },
+  "polymarketContracts": {
+    "USDC": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+    "USDC_NATIVE": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+    "CTF": "0x4D97DCd97eC945f40cF65F87097ACe5EA0476045",
+    "CTF_EXCHANGE": "0x4bFb41d5B3570DeFd03C39a9A4D8dE6Bd8B8982E",
+    "NEG_RISK_EXCHANGE": "0xC5d563A36AE78145C45a50134d48A1215220f80a",
+    "NEG_RISK_ADAPTER": "0xd91E80cF2E7be2e162c6513ceD06f1dD0dA35296"
+  },
+  "uniswapConfig": {
+    "router": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+    "wmatic": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+    "poolFee": 3000
+  }
+}

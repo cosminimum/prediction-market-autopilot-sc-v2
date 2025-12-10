@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-11-16T02:10:35.474Z",
+  "market": "Elon Musk # tweets Nov 11-18 (260-279)",
+  "tokenId": "350673840410534090730673873785725712598688938341784245351134658608710180940",
+  "tradeSize": 1.5,
+  "users": [
+    {
+      "name": "User 1",
+      "safeAddress": "0x86C9102B5E312F7BAEFe435fcE588Cc826dBB436",
+      "operatorAddress": "0x969285B985D9786192058e6905E8871DD09548b4",
+      "tradeSize": 1.5,
+      "price": 0.95,
+      "status": "SUCCESS"
+    },
+    {
+      "name": "User 2",
+      "safeAddress": "0xA6B53CE33528c06728Eb05ec50c3Fc9ac552fF74",
+      "operatorAddress": "0x084d7EE662fC6a272C413e31EF279b36760f02aF",
+      "tradeSize": 1.5,
+      "price": 0.95,
+      "status": "SUCCESS"
+    }
+  ]
+}

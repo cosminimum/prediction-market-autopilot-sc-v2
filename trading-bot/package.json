@@ -1,0 +1,44 @@
+{
+  "name": "polymarket-trading-bot",
+  "version": "2.0.0",
+  "description": "TypeScript trading bot for Polymarket crypto prediction markets with web dashboard",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "server": "tsx src/server.ts",
+    "server:dev": "tsx watch src/server.ts",
+    "bot": "tsx src/bot.ts",
+    "bot:scan": "tsx src/bot.ts --scan",
+    "bot:balance": "tsx src/bot.ts --balance",
+    "trade": "tsx scripts/market-trade.ts",
+    "trade:btc-up": "tsx scripts/direct-trade.ts --btc-up",
+    "trade:btc-down": "tsx scripts/direct-trade.ts --btc-down",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@polymarket/clob-client": "^4.22.8",
+    "better-sqlite3": "^11.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^24.10.1",
+    "@types/ws": "^8.5.10",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.6.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

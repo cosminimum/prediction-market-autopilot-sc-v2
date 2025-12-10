@@ -1,0 +1,66 @@
+{
+  "name": "prediction-market-autopilot-sc",
+  "version": "1.0.0",
+  "description": "Prediction Market Autopilot SC",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "test:trade": "hardhat run scripts/test-trade.ts --network polygon",
+    "deploy:local": "hardhat run scripts/deploy.ts --network hardhat",
+    "deploy:polygon": "hardhat run scripts/deploy.ts --network polygon",
+    "deploy:amoy": "hardhat run scripts/deploy.ts --network polygonAmoy",
+    "deploy:safe": "ts-node scripts/deploy-safe.ts",
+    "deploy:safe-with-module": "ts-node scripts/deploy-safe-with-module.ts",
+    "fund:operator": "hardhat run scripts/fund-operator.ts --network polygon",
+    "verify": "hardhat verify",
+    "clean": "hardhat clean",
+    "typechain": "hardhat typechain"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psorinionut/prediction-market-autopilot-sc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/psorinionut/prediction-market-autopilot-sc/issues"
+  },
+  "homepage": "https://github.com/psorinionut/prediction-market-autopilot-sc#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^3.1.2",
+    "@nomicfoundation/hardhat-ignition": "^0.15.15",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.16",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.3",
+    "@nomicfoundation/ignition-core": "^0.15.14",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.10.0",
+    "chai": "^4.5.0",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.27.0",
+    "hardhat-gas-reporter": "^2.3.0",
+    "solidity-coverage": "^0.8.16",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "@polymarket/builder-relayer-client": "^0.0.6",
+    "@polymarket/builder-signing-sdk": "^0.0.8",
+    "@polymarket/clob-client": "^4.22.8",
+    "@safe-global/protocol-kit": "^6.1.1",
+    "@safe-global/safe-contracts": "^1.4.1-2",
+    "dotenv": "^17.2.3",
+    "viem": "^2.38.6"
+  }
+}

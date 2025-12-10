@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-11-16T10:01:45.574Z",
+  "market": "Elon Tweets 260-279",
+  "tokenId": "350673840410534090730673873785725712598688938341784245351134658608710180940",
+  "tradeAmount": "$1.50",
+  "results": [
+    {
+      "user": "User 1",
+      "success": true
+    },
+    {
+      "user": "User 2",
+      "success": true
+    }
+  ]
+}

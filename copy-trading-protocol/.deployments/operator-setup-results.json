@@ -1,0 +1,21 @@
+{
+  "timestamp": "2025-11-16T09:40:04.320Z",
+  "results": [
+    {
+      "user": "User 1",
+      "operator": "0x969285B985D9786192058e6905E8871DD09548b4",
+      "safe": "0x86c9102b5e312f7baefe435fce588cc826dbb436",
+      "apiKeyCreated": true,
+      "safeDeployed": true,
+      "txHash": "0x5767264ae32943ca753e971b77070cd27699f65d428fd01478faf61ed9497c87"
+    },
+    {
+      "user": "User 2",
+      "operator": "0x084d7EE662fC6a272C413e31EF279b36760f02aF",
+      "safe": "0xa6b53ce33528c06728eb05ec50c3fc9ac552ff74",
+      "apiKeyCreated": true,
+      "safeDeployed": true,
+      "txHash": "0x1b2a70d5045de78c3e7ed9e517515d2fb4a18bc9b211bfaf2e931a650ee1017a"
+    }
+  ]
+}

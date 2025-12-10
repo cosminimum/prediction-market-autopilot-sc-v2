@@ -1,0 +1,9 @@
+{
+  "moduleV4Address": "0x0410803a1d336F328e8ef228cc2Fc496750C6479",
+  "deploymentTx": "0x2349a5dc405420a0c9a336f37467d516bfd36720c1d87eaad5197740ef472143",
+  "network": "polygon",
+  "deployer": "0x7DC610E48392682AAE62BE53D7Aa0a30905Ace25",
+  "timestamp": "2025-11-14T20:10:00.000Z",
+  "polygonscanUrl": "https://polygonscan.com/address/0x0410803a1d336F328e8ef228cc2Fc496750C6479",
+  "note": "Fixed version - uses CONDITIONAL_TOKENS for setApprovalForAll"
+}

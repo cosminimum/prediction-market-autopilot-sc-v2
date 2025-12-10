@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-11-16T01:35:44.476Z",
+  "users": [
+    {
+      "name": "User 1",
+      "userEOA": "0xdc370B2066417dEEA8B086af24967262725f15Fd",
+      "operatorAddress": "0x969285B985D9786192058e6905E8871DD09548b4",
+      "safeAddress": "0x86C9102B5E312F7BAEFe435fcE588Cc826dBB436"
+    },
+    {
+      "name": "User 2",
+      "userEOA": "0xbdf3fbccbd4612ab56c770e1ad6eb982040e7254",
+      "operatorAddress": "0x084d7EE662fC6a272C413e31EF279b36760f02aF",
+      "safeAddress": "0xA6B53CE33528c06728Eb05ec50c3Fc9ac552fF74"
+    }
+  ],
+  "transactions": [],
+  "market": {
+    "name": "Elon Musk # of Tweets (Nov 11-18) - 260-279",
+    "conditionId": "0x",
+    "tokenId": ""
+  },
+  "phase": "AWAITING_FUNDING"
+}

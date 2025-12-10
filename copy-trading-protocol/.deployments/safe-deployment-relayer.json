@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-11-16T08:53:29.878Z",
+  "results": [
+    {
+      "user": "User 1",
+      "safe": "0x86C9102B5E312F7BAEFe435fcE588Cc826dBB436",
+      "txHash": "FAILED",
+      "success": false
+    },
+    {
+      "user": "User 2",
+      "safe": "0xA6B53CE33528c06728Eb05ec50c3Fc9ac552fF74",
+      "txHash": "FAILED",
+      "success": false
+    }
+  ]
+}

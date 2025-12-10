@@ -1,0 +1,9 @@
+{
+  "safe": "0x1a4d0b7bf5f1b7d45c3e07dcee45b745852ef942",
+  "module": "0x0410803a1d336F328e8ef228cc2Fc496750C6479",
+  "market": "Gemini 3.0 Released by November 22",
+  "approvalTx": "0x644896fa79cbe6a215109a282c0808312808dc143aef7f480522513730d3b858",
+  "usdcApproved": 1,
+  "timestamp": "2025-11-14T20:55:03.594Z",
+  "note": "USDC approved - ready for trade execution"
+}

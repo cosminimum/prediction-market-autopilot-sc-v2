@@ -1,0 +1,33 @@
+{
+  "name": "hydra-bot",
+  "version": "1.0.0",
+  "description": "Single-class Polymarket trading bot with Near-Certainty Arbitrage strategy",
+  "main": "dist/hydra.js",
+  "type": "commonjs",
+  "scripts": {
+    "hydra": "tsx src/hydra.ts",
+    "withdraw": "tsx src/withdraw.ts",
+    "register": "tsx src/register-user.ts",
+    "test-trade": "tsx src/test-trade.ts",
+    "setup-sell": "tsx src/setup-sell-approval.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@polymarket/builder-relayer-client": "^0.0.7",
+    "@polymarket/builder-signing-sdk": "^0.0.8",
+    "@polymarket/clob-client": "^4.22.8",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.6.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

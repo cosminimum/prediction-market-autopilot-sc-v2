@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "operator": "0x7DC610E48392682AAE62BE53D7Aa0a30905Ace25",
+  "polymarketSafe": "0x23915F2503DffCCAfa85Aa544BF1056C05fC5Dcc",
+  "market": "Gemini 3.0 Released by November 22",
+  "signatureType": 2,
+  "signatureTypeName": "POLY_GNOSIS_SAFE",
+  "order": {
+    "tokenId": "27118005682285918993655007097581489752967238777541949407788676156434813461406",
+    "orderId": "0x704afd3842fbd41d329c9bac9fa0b27ea8828e01c370e486819eef5d9194addc",
+    "side": "BUY",
+    "price": 0.867,
+    "size": 2,
+    "sharesReceived": 2
+  },
+  "balancesAfter": {
+    "usdcE": "0.269825",
+    "yesTokens": "2.0"
+  },
+  "transactions": {
+    "usdceApproval": "0x3214ab66c028dfd4cdf8d020a6ce4ec30b03a32d2fec436e58e7311591ef1ade",
+    "conditionalTokensApproval": "0xbc4d717ea8670b2f8ca8155aa841563a12996ea3bc4d9fb57c3b2b3e6d9437cd"
+  },
+  "timestamp": "2025-11-15T18:50:58.935Z",
+  "notes": [
+    "SignatureType 2 (POLY_GNOSIS_SAFE) successfully validated",
+    "Operator signs as Safe owner",
+    "Safe holds positions (non-custodial)",
+    "No user interaction needed for copy trading",
+    "Polymarket uses USDC.e (bridged), not native USDC"
+  ]
+}
